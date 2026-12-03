@@ -11,7 +11,7 @@ redirect_from:
 
 <figure class="academic-rabbit-line teaching-intro">
   <blockquote>
-    <p>Teaching is the craft of making the complicated simple. And making the simply joyful. One must look at the beautiful faces that light up from learning well</p>
+    <p>Teaching is the craft of making the complicated simple. And making the simple joyful. One must look at the beautiful faces that light up from learning well.</p>
     <cite>Hunter Ng</cite>
   </blockquote>
   {% include academic-rabbit.html kind='teaching' %}

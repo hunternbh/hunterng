@@ -485,6 +485,9 @@ body.dark-mode .paper-irb {
 <summary>Awards</summary>
 <div class="research-section__content" markdown="1">
 
+- 2026 Baruch College PHD-BUS Research Grant
+- 2026/27 Jean Boddewyn International Business Research Grant
+- 2026 Graduate Center Presentation Support Fund
 - 2025/2026 Zicklin Dean’s Teaching Award
 - Mills & Tannenbaum Award 2025
 - Donald Vredenburgh Research Grant 2025

@@ -273,6 +273,7 @@ body.dark-mode .paper-irb {
 **Accounting**
 
 - <span class="role-tag paper-working">Working Paper</span> Recovering Accounting Judgment with AI: Textual and Non-Textual Experiments
+  - [Download Slides]({{ site.baseurl }}/files/papers/recovering-accounting-judgment-with-ai-slides.pdf)
 
 **Finance**
 
